@@ -1,0 +1,13 @@
+# Cache directories
+.yplay_spleeter_cache/
+
+# Python virtual environments
+.yplay_spleeter_venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# IDE / Editor specific files
+.vscode/
+.idea/
